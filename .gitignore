@@ -1,0 +1,10 @@
+.venv/
+originals/
+__pycache__/
+.vscode/
+.env
+*.pyc
+download.py
+convert.py
+Thumbs.db
+.DS_Store

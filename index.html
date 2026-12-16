@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Black Hand Tattoo — Тату-студия в Москве
+    </title>
+
+    <meta
+        name="description"
+        content="Тату-студия Black Hand Tattoo в Москве.
+        Галерея работ, эскизы и запись на сеанс через Telegram.
+        Малая Юшуньская улица, гостиница Берлин."
+    >
+
+    <meta name="theme-color" content="#080808">
+
+    <link rel="icon" href="mark.svg">
+
+    <link
+        rel="preload"
+        href="anton.ttf"
+        as="font"
+        type="font/ttf"
+        crossorigin
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+    <script defer src="app.js"></script>
+
+</head>
+
+<body id="top">
+
+    <!-- Иконки -->
+
+    <svg
+        xmlns="http://www.w3.org/2000/svg"
+        style="position:absolute"
+        width="0"
+        height="0"
+        aria-hidden="true"
+    >
+
+        <symbol id="tg" viewBox="0 0 24 24">
+
+            <path
+                fill="currentColor"
+                d="M2 11 21 3Q23 2 22 6L19 20Q18.6 22 16 20L10 15Q9 14 11 12L18 6.8 7.5 13.5 2 12.3Q.4 12 2 11"
+            />
+
+        </symbol>
+
+        <symbol id="arrow" viewBox="0 0 24 24">
+
+            <path
+                d="M4 20 20 4M5 4H20V19"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+            />
+
+        </symbol>
+
+    </svg>
+
+    <!-- Шапка сайта -->
+
+    <header>
+
+        <a class="brand" href="#top">
+
+            <img src="mark.svg" alt="">
+
+            BLACK HAND
+
+            <small>TATTOO</small>
+
+        </a>
+
+        <nav id="links">
+
+            <a href="#works">Работы</a>
+
+            <a href="#studio">Студия</a>
+
+            <a href="#styles">Стили</a>
+
+            <a href="#booking">Запись</a>
+
+            <a href="#faq">FAQ</a>
+
+            <a href="#contacts">Контакты</a>
+
+        </nav>
+
+        <a
+            class="channel"
+            href="https://t.me/black_hand_tattoo"
+            target="_blank"
+            rel="noopener"
+        >
+
+            <svg>
+                <use href="#tg"></use>
+            </svg>
+
+            Telegram
+
+        </a>
+
+        <button
+            id="menu"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="links"
+        >
+            ☰
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- Главный экран -->
+
+        <section class="hero">
+
+            <div class="scene">
+
+                <img
+                    id="cover"
+                    src="photos/376_1.webp"
+                    alt="Татуировка оленя на спине"
+                    fetchpriority="high"
+                >
+
+            </div>
+
+            <div class="copy">
+
+                <div class="label">
+                    Тату-студия · Москва
+                </div>
+
+                <h1>
+
+                    BLACK HAND
+
+                    <br>
+
+                    TATTOO
+
+                    <svg
+                        viewBox="0 0 120 120"
+                        aria-hidden="true"
+                    >
+
+                        <path
+                            d="M52 3L69 113M5 74L111 38M17 22L103 96M90 8L29 108"
+                            stroke="#be1732"
+                            stroke-width="8"
+                        />
+
+                        <path
+                            d="M46 9L75 118M1 69L120 41M12 14L110 98M98 2L22 108"
+                            stroke="#be1732"
+                            stroke-width="2"
+                        />
+
+                    </svg>
+
+                </h1>
+
+                <a
+                    class="cta"
+                    href="https://t.me/tattoo_aleksey"
+                    target="_blank"
+                    rel="noopener"
+                >
+
+                    Записаться на сеанс
+
+                    <svg class="arrow">
+                        <use href="#arrow"></use>
+                    </svg>
+
+                </a>
+
+            </div>
+
+            <div class="bar">
+
+                <a href="#works">
+                    ↓ &nbsp; Смотреть работы
+                </a>
+
+                <div class="slider">
+
+                    <button
+                        id="heroPrev"
+                        aria-label="Предыдущая фотография"
+                    >
+                        ←
+                    </button>
+
+                    <output id="counter">
+                        01 / 03
+                    </output>
+
+                    <button
+                        id="heroNext"
+                        aria-label="Следующая фотография"
+                    >
+                        →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Галерея -->
+
+        <section id="works">
+
+            <div class="label">
+                Портфолио
+            </div>
+
+            <h2>Работы студии</h2>
+
+            <div id="grid"></div>
+
+            <button id="more">
+                Показать ещё ↓
+            </button>
+
+        </section>
+
+        <!-- О студии -->
+
+        <section id="studio" class="split">
+
+            <img
+                src="photos/379_0.webp"
+                loading="lazy"
+                alt="Миниатюрные татуировки на кисти"
+            >
+
+            <div>
+
+                <div class="label">
+                    О студии
+                </div>
+
+                <h2>Black Hand</h2>
+
+                <p>
+                    Наша студия находится в Москве,
+                    в гостинице «Берлин».
+                    В портфолио рядом с крошечной бабочкой
+                    на запястье можно увидеть ксеноморфа,
+                    который занимает почти всё плечо.
+                </p>
+
+                <p>
+                    В Telegram показываем эскизы,
+                    свежие и зажившие татуировки.
+                    Если понравилась конкретная работа,
+                    отправьте её при записи,
+                    чтобы выбрать мастера.
+                </p>
+
+                <h3>Мастера</h3>
+
+                <p>
+
+                    <a
+                        class="line"
+                        href="https://t.me/black_hand_tattoo/338"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        Две бабочки от двух мастеров
+
+                        <svg class="arrow">
+                            <use href="#arrow"></use>
+                        </svg>
+
+                    </a>
+
+                </p>
+
+                <a
+                    class="line"
+                    href="https://t.me/black_hand_tattoo/397"
+                    target="_blank"
+                    rel="noopener"
+                >
+
+                    Орнамент второго мастера
+
+                    <svg class="arrow">
+                        <use href="#arrow"></use>
+                    </svg>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Стили -->
+
+        <section id="styles">
+
+            <div class="label">
+                Стили и мотивы
+            </div>
+
+            <h2>
+                Выберите направление
+            </h2>
+
+            <div id="choices"></div>
+
+        </section>
+
+        <!-- Как записаться -->
+
+        <section id="booking">
+
+            <div class="label">
+                Как записаться
+            </div>
+
+            <h2>От идеи до сеанса</h2>
+
+            <ol>
+
+                <li>
+
+                    Опишите идею
+
+                    <p>
+                        Пришлите в Telegram сюжет,
+                        примеры работ или свой рисунок.
+                    </p>
+
+                </li>
+
+                <li>
+
+                    Укажите детали
+
+                    <p>
+                        Напишите, где хотите сделать
+                        татуировку и какого она будет
+                        размера в сантиметрах.
+                    </p>
+
+                </li>
+
+                <li>
+
+                    Согласуйте дату
+
+                    <p>
+                        Уточните у мастера стоимость,
+                        длительность и свободное время.
+                        Дождитесь подтверждения записи.
+                    </p>
+
+                </li>
+
+            </ol>
+
+            <a
+                class="cta"
+                href="https://t.me/tattoo_aleksey"
+                target="_blank"
+                rel="noopener"
+            >
+
+                Записаться на сеанс
+
+                <svg class="arrow">
+                    <use href="#arrow"></use>
+                </svg>
+
+            </a>
+
+        </section>
+
+        <!-- Часто задаваемые вопросы -->
+
+        <section id="faq">
+
+            <div class="label">
+                FAQ
+            </div>
+
+            <h2>Частые вопросы</h2>
+
+            <details>
+
+                <summary>
+                    Сколько стоит татуировка?
+                </summary>
+
+                <p>
+                    Для оценки отправьте мастеру идею,
+                    размер и место нанесения.
+                    Уточните, сколько сеансов потребуется
+                    и как рассчитывается стоимость каждого.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Можно ли исправить старую татуировку?
+                </summary>
+
+                <p>
+                    В студии занимаются
+
+                    <a
+                        class="line"
+                        href="https://t.me/black_hand_tattoo/418"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        коррекцией чужих работ
+                    </a>.
+
+                    Пришлите фотографию татуировки
+                    и опишите, что хотите изменить.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Где посмотреть эскизы?
+                </summary>
+
+                <p>
+                    В Telegram-канале есть рубрика
+                    «Эскиз каждый день».
+
+                    Например,
+
+                    <a
+                        class="line"
+                        href="https://t.me/black_hand_tattoo/430"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        серия по греческим мифам
+                    </a>.
+
+                    Доступность рисунка уточните у мастера.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Можно увидеть зажившие работы?
+                </summary>
+
+                <p>
+                    Да, в канале опубликована
+
+                    <a
+                        class="line"
+                        href="https://t.me/black_hand_tattoo/410"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        фотография зажившей татуировки
+                    </a>.
+
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Как найти студию?
+                </summary>
+
+                <p>
+                    Ориентир — гостиница «Берлин»
+                    на Малой Юшуньской улице в Москве.
+                    Перед визитом уточните вход
+                    и номер кабинета в Telegram.
+                </p>
+
+            </details>
+
+        </section>
+
+        <!-- Контакты -->
+
+        <section id="contacts">
+
+            <div class="label">
+                Контакты
+            </div>
+
+            <h2>На связи</h2>
+
+            <p>
+
+                Москва, Малая Юшуньская улица
+
+                <br>
+
+                Гостиница «Берлин»
+
+            </p>
+
+            <a
+                class="line"
+                href="https://yandex.ru/maps/?text=Москва+Малая+Юшуньская+гостиница+Берлин"
+                target="_blank"
+                rel="noopener"
+            >
+
+                Открыть карту
+
+                <svg class="arrow">
+                    <use href="#arrow"></use>
+                </svg>
+
+            </a>
+
+            <p class="contact-info">
+
+                <a href="tel:+79099871751">
+                    +7 909 987 1751
+                </a>
+
+                <br>
+
+                <a
+                    href="https://t.me/tattoo_aleksey"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    @tattoo_aleksey
+                </a>
+
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Подвал -->
+
+    <footer>
+
+        <a href="#top">
+            BLACK HAND TATTOO ↑
+        </a>
+
+        <a href="tel:+79099871751">
+            +7 909 987 1751
+        </a>
+
+        <a
+            href="https://vk.com/allo1979"
+            target="_blank"
+            rel="noopener"
+        >
+            ВКонтакте
+        </a>
+
+        <a
+            href="https://t.me/black_hand_tattoo"
+            target="_blank"
+            rel="noopener"
+        >
+            Telegram
+        </a>
+
+    </footer>
+
+    <!-- Плавающая кнопка Telegram -->
+
+    <a
+        class="float"
+        href="https://t.me/tattoo_aleksey"
+        target="_blank"
+        rel="noopener"
+        aria-label="Записаться в Telegram"
+    >
+
+        <svg>
+            <use href="#tg"></use>
+        </svg>
+
+    </a>
+
+    <!-- Увеличение фотографий -->
+
+    <dialog
+        id="lightbox"
+        aria-label="Просмотр работ"
+    >
+
+        <button
+            id="close"
+            aria-label="Закрыть фотографию"
+        >
+            ×
+        </button>
+
+        <img id="largeImage" alt="">
+
+        <div class="slider">
+
+            <button
+                id="galleryPrev"
+                aria-label="Предыдущая работа"
+            >
+                ←
+            </button>
+
+            <a
+                id="source"
+                target="_blank"
+                rel="noopener"
+            >
+                Публикация ↗
+            </a>
+
+            <button
+                id="galleryNext"
+                aria-label="Следующая работа"
+            >
+                →
+            </button>
+
+        </div>
+
+    </dialog>
+
+</body>
+
+</html>
